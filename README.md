@@ -60,5 +60,5 @@ esp32-ir-light-switch-bot/
 
 1. Arduino IDE에 ESP32 보드 패키지와 IRremote, ESP32Servo 라이브러리를 설치합니다.
 2. `v2_switch_press_state_machine.ino`를 업로드하고 시리얼 모니터(115200)를 엽니다.
-3. 리모컨 버튼을 눌러 `[입력] command = 0x..` 값을 확인하고, 코드의 `CMD_ON`, `CMD_OFF`, `CMD_STOP`을 내 리모컨 값으로 바꿉니다.
+3. 코드의 버튼 값(1번 `0x0C`, 2번 `0x18`, 정지 `0x16`)은 사용 중인 리모컨에서 확인한 값입니다. 다른 리모컨을 쓴다면 버튼을 눌러 `[입력] command = 0x..` 값을 확인하고 `CMD_ON`, `CMD_OFF`, `CMD_STOP`을 바꿉니다.
 4. 스위치 위치에 맞게 `HOME_ANGLE`, `ON_ANGLE`, `OFF_ANGLE`을 조정합니다. 기본값은 오른쪽을 누르면 켜지고 왼쪽을 누르면 꺼지는 시소형 스위치 기준이며, 90°를 중심으로 켜기 40°(오른쪽)와 끄기 140°(왼쪽)를 대칭으로 둡니다. 서보를 반대로 달았다면 두 값을 서로 바꿉니다.
